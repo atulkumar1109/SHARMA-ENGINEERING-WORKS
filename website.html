@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sharma Engineering Works | Iron &amp; Steel Gates, Grills, Railings &amp; Shutters — Maner, Patna</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            display: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          colors: {
+            cream: '#FAF9F6',
+            sage: '#8FA88B',
+            sageSoft: '#E8F0E6',
+            sageDeep: '#4E6B4A',
+            mud: '#8B5E3C',
+            mudLight: '#A67B5B',
+            mudSoft: '#F2E8DF',
+            vibrant: '#F97316',
+            vibrantDeep: '#EA580C',
+            charcoal: '#2D241E',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #2D241E;
+      overflow-x: hidden;
+    }
+
+    /* Subtle repeating SEW mandala logo watermark background */
+    .watermark-bg {
+      background-color: #FAF9F6;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(143, 168, 139, 0.22), transparent 34%),
+        radial-gradient(circle at 88% 15%, rgba(249, 115, 22, 0.10), transparent 32%),
+        radial-gradient(circle at 50% 80%, rgba(139, 94, 60, 0.10), transparent 40%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%238B5E3C' stroke-opacity='0.065' stroke-width='1.1'%3E%3Ccircle cx='110' cy='110' r='74' stroke-dasharray='5 5'/%3E%3Ccircle cx='110' cy='110' r='48'/%3E%3Cpath d='M110 24 L126 68 L170 52 L144 92 L192 110 L144 128 L170 168 L126 152 L110 196 L94 152 L50 168 L76 128 L28 110 L76 92 L50 52 L94 68 Z'/%3E%3Ctext x='110' y='115' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='16' fill='%238FA88B' fill-opacity='0.14' stroke='none'%3ESEW%3C/text%3E%3C/g%3E%3C/svg%3E");
+      background-attachment: fixed;
+    }
+
+    /* Traditional Indian geometric divider pattern in sage, mud & orange */
+    .indian-border {
+      height: 10px;
+      width: 100%;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='10' viewBox='0 0 40 10'%3E%3Crect width='40' height='10' fill='%23F2E8DF'/%3E%3Cpolygon points='0,10 10,0 20,10' fill='%238FA88B'/%3E%3Cpolygon points='20,10 30,0 40,10' fill='%23F97316'/%3E%3Ccircle cx='20' cy='5' r='2' fill='%238B5E3C'/%3E%3C/svg%3E");
+      background-repeat: repeat-x;
+    }
+
+    /* Smooth springy hover and click animations */
+    .spring-btn {
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.22s ease, background-color 0.2s ease;
+    }
+    .spring-btn:hover {
+      transform: translateY(-2px);
+    }
+    .spring-btn:active {
+      transform: scale(0.95);
+    }
+
+    .design-card {
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+    }
+    .design-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 38px -14px rgba(139, 94, 60, 0.22), 0 8px 18px -8px rgba(249, 115, 22, 0.14);
+      border-color: #F97316;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Uniform responsive resizing for real uploaded photographs */
+    .card-media { aspect-ratio: 4 / 3; overflow: hidden; position: relative; background: #f3f1ed; }
+    .card-media img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; transition: transform 0.4s ease; }
+    .card:hover .card-media img { transform: scale(1.05); }
+    .lightbox-media img { width: 100%; max-height: 70vh; object-fit: contain; background: #f8f6f2; border-radius: 12px; }
+
+    ::-webkit-scrollbar { width: 9px; height: 9px; }
+    ::-webkit-scrollbar-track { background: #F2E8DF; }
+    ::-webkit-scrollbar-thumb { background: #8FA88B; border-radius: 999px; border: 2px solid #F2E8DF; }
+    ::-webkit-scrollbar-thumb:hover { background: #F97316; }
+  </style>
+</head>
+<body class="watermark-bg antialiased selection:bg-vibrant selection:text-white">
+
+  <!-- Top Traditional Geometric Accent Strip -->
+  <div class="indian-border"></div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-white/90 border-b border-mud/15 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-3">
+      <!-- Redesigned Inline SVG Logo -->
+      <a href="#" class="flex items-center gap-3 group spring-btn">
+        <div class="w-12 h-12 rounded-2xl bg-sageSoft border-2 border-mud/30 flex items-center justify-center shadow-sm">
+          <svg viewBox="0 0 64 64" class="w-9 h-9" aria-label="Sharma Engineering Works Logo">
+            <!-- Outer Wrought-Iron Frame -->
+            <rect x="6" y="6" width="52" height="52" rx="12" fill="#FFFFFF" stroke="#8B5E3C" stroke-width="2.5"/>
+            <!-- Mandala / Lotus Petals -->
+            <path d="M32 10 C37 18, 41 21, 50 22 C43 28, 42 33, 46 42 C38 39, 34 42, 32 50 C30 42, 26 39, 18 42 C22 33, 21 28, 14 22 C23 21, 27 18, 32 10 Z" fill="#8FA88B" fill-opacity="0.38" stroke="#4E6B4A" stroke-width="1.4"/>
+            <!-- Inner Geometric Diamond -->
+            <polygon points="32,16 48,32 32,48 16,32" fill="none" stroke="#F97316" stroke-width="2"/>
+            <!-- Center Monogram Badge -->
+            <circle cx="32" cy="32" r="10.5" fill="#8B5E3C"/>
+            <text x="32" y="35.5" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" letter-spacing="0.5">SEW</text>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="font-display font-extrabold text-base sm:text-lg text-charcoal group-hover:text-vibrantDeep transition-colors">
+            Sharma Engineering Works
+          </div>
+          <div class="text-[11px] font-medium text-mud hidden sm:block">
+            Production of Iron &amp; Steel Products
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-charcoal/80">
+        <a href="#catalog" class="hover:text-vibrant transition-colors">Explore Designs</a>
+        <a href="#categories" class="hover:text-vibrant transition-colors">Categories</a>
+        <a href="#about" class="hover:text-vibrant transition-colors">Workshop</a>
+        <a href="#contact" class="hover:text-vibrant transition-colors">Contact</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button id="openShortlistBtn" class="spring-btn relative px-3.5 py-2 rounded-xl bg-sageSoft hover:bg-sage/30 border border-sage text-sageDeep font-bold text-xs sm:text-sm flex items-center gap-2">
+          <span>Shortlist</span>
+          <span id="shortlistCount" class="px-1.5 py-0.5 rounded-full bg-vibrant text-white text-xs font-extrabold">0</span>
+        </button>
+        <a href="https://wa.me/919334634952?text=Namaste%20Arjun%20ji%2C%20I%20am%20exploring%20designs%20from%20Sharma%20Engineering%20Works%20and%20would%20like%20to%20discuss%20my%20requirement." target="_blank" rel="noopener noreferrer" class="spring-btn px-4 py-2 rounded-xl bg-vibrant hover:bg-vibrantDeep text-white font-bold text-xs sm:text-sm shadow-md shadow-orange-500/20">
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative pt-10 pb-12 sm:pt-14 sm:pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6 reveal">
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-charcoal">
+          Timeless Iron &amp; Steel Craftsmanship for <span class="text-vibrant">Modern Homes</span>
+        </h1>
+
+        <p class="text-charcoal/80 text-base sm:text-lg max-w-2xl leading-relaxed">
+          Explore curated architectural designs for <strong class="text-mud">Main Gates</strong>, <strong class="text-mud">Window &amp; Safety Grills</strong>, <strong class="text-mud">Balcony &amp; Stair Railings</strong>, and <strong class="text-mud">Rolling Shutters</strong>. Browse styles, shortlist your favorite design codes, and connect directly with <strong class="text-charcoal">Arjun Kumar</strong> on WhatsApp.
+        </p>
+
+        <div class="flex flex-wrap gap-3 pt-1">
+          <a href="#catalog" class="spring-btn px-7 py-3.5 rounded-2xl bg-vibrant hover:bg-vibrantDeep text-white font-bold text-sm sm:text-base shadow-lg shadow-orange-500/25">
+            Explore Design Gallery
+          </a>
+          <a href="#contact" class="spring-btn px-7 py-3.5 rounded-2xl bg-white hover:bg-mudSoft border border-mud/30 text-mud font-bold text-sm sm:text-base shadow-sm">
+            Contact Workshop
+          </a>
+        </div>
+
+        <!-- Clean Explore Highlights -->
+        <div class="grid grid-cols-3 gap-3 pt-2 max-w-xl">
+          <div class="p-3.5 rounded-2xl bg-white border border-sage/40 shadow-sm">
+            <div class="text-xl sm:text-2xl font-extrabold text-sageDeep">480+</div>
+            <div class="text-[11px] sm:text-xs font-semibold text-mud">Visual Designs</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-white border border-mud/25 shadow-sm">
+            <div class="text-xl sm:text-2xl font-extrabold text-mud">4</div>
+            <div class="text-[11px] sm:text-xs font-semibold text-charcoal/70">Core Categories</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-white border border-vibrant/30 shadow-sm">
+            <div class="text-xl sm:text-2xl font-extrabold text-vibrant">Custom</div>
+            <div class="text-[11px] sm:text-xs font-semibold text-charcoal/70">Site-Fit Making</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Workshop Profile Card -->
+      <div class="lg:col-span-5 reveal">
+        <div class="relative rounded-3xl p-6 sm:p-8 bg-white border-2 border-mud/20 shadow-xl shadow-mud/10 overflow-hidden">
+          <!-- Subtle Corner Mandala -->
+          <svg viewBox="0 0 180 180" class="w-36 h-36 absolute -top-10 -right-10 text-sage/25 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="90" cy="90" r="76" stroke-dasharray="6 5"/>
+            <circle cx="90" cy="90" r="46"/>
+            <path d="M90 10 L108 72 L170 90 L108 108 L90 170 L72 108 L10 90 L72 72 Z"/>
+          </svg>
+
+          <div class="relative z-10 text-center space-y-4">
+            <div class="w-20 h-20 rounded-2xl bg-sageSoft border-2 border-mud/30 mx-auto flex items-center justify-center shadow-sm">
+              <svg viewBox="0 0 64 64" class="w-14 h-14">
+                <rect x="6" y="6" width="52" height="52" rx="12" fill="#FFFFFF" stroke="#8B5E3C" stroke-width="2.5"/>
+                <path d="M32 10 C37 18, 41 21, 50 22 C43 28, 42 33, 46 42 C38 39, 34 42, 32 50 C30 42, 26 39, 18 42 C22 33, 21 28, 14 22 C23 21, 27 18, 32 10 Z" fill="#8FA88B" fill-opacity="0.38" stroke="#4E6B4A" stroke-width="1.4"/>
+                <polygon points="32,16 48,32 32,48 16,32" fill="none" stroke="#F97316" stroke-width="2"/>
+                <circle cx="32" cy="32" r="10.5" fill="#8B5E3C"/>
+                <text x="32" y="35.5" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">SEW</text>
+              </svg>
+            </div>
+
+            <div>
+              <h2 class="font-display text-2xl font-extrabold text-charcoal">Sharma Engineering Works</h2>
+              <p class="text-sm font-medium text-mud mt-1">Production of Iron and Steel Products</p>
+            </div>
+
+            <div class="indian-border rounded-full opacity-70"></div>
+
+            <div class="space-y-1.5 text-sm font-semibold text-charcoal">
+              <p class="text-base font-extrabold text-sageDeep">Arjun Kumar</p>
+              <p>📞 <a href="tel:+919334634952" class="hover:text-vibrant transition-colors">9334634952</a></p>
+              <p class="text-xs text-mud break-all">✉️ arjunkumar9334634952@gmail.com</p>
+            </div>
+
+            <div class="px-4 py-2.5 rounded-2xl bg-mudSoft border border-mud/20 text-xs font-bold text-mud">
+              Maner Shrai Mohalla, Maner, Patna, Bihar
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Category Overview Cards -->
+  <section id="categories" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 reveal">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <button onclick="window.__selectCategory('Main Gates')" class="spring-btn text-left p-4 rounded-2xl bg-white border border-mud/20 hover:border-vibrant shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-sageSoft text-sageDeep flex items-center justify-center font-extrabold text-sm mb-2.5">MG</div>
+        <div class="font-bold text-charcoal text-sm sm:text-base">Main Gates</div>
+        <div class="text-xs text-mud mt-0.5">140 Designs</div>
+      </button>
+      <button onclick="window.__selectCategory('Window & Safety Grills')" class="spring-btn text-left p-4 rounded-2xl bg-white border border-mud/20 hover:border-vibrant shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-mudSoft text-mud flex items-center justify-center font-extrabold text-sm mb-2.5">WG</div>
+        <div class="font-bold text-charcoal text-sm sm:text-base">Window &amp; Safety Grills</div>
+        <div class="text-xs text-mud mt-0.5">130 Designs</div>
+      </button>
+      <button onclick="window.__selectCategory('Balcony & Stair Railings')" class="spring-btn text-left p-4 rounded-2xl bg-white border border-mud/20 hover:border-vibrant shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-orange-50 text-vibrantDeep flex items-center justify-center font-extrabold text-sm mb-2.5">BR</div>
+        <div class="font-bold text-charcoal text-sm sm:text-base">Balcony &amp; Stair Railings</div>
+        <div class="text-xs text-mud mt-0.5">120 Designs</div>
+      </button>
+      <button onclick="window.__selectCategory('Rolling Shutters')" class="spring-btn text-left p-4 rounded-2xl bg-white border border-mud/20 hover:border-vibrant shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-sageSoft text-sageDeep flex items-center justify-center font-extrabold text-sm mb-2.5">RS</div>
+        <div class="font-bold text-charcoal text-sm sm:text-base">Rolling Shutters</div>
+        <div class="text-xs text-mud mt-0.5">90 Designs</div>
+      </button>
+    </div>
+  </section>
+
+  <!-- Main Explore-Only Catalog Section -->
+  <section id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+    <!-- Sticky Filter Bar -->
+    <div class="sticky top-[74px] z-30 rounded-2xl bg-white/95 backdrop-blur-md border border-mud/20 p-3 sm:p-4 mb-8 shadow-md shadow-mud/5">
+      <div class="flex flex-col xl:flex-row gap-3 xl:items-center xl:justify-between">
+        <!-- Category Tabs -->
+        <div id="categoryTabs" class="flex flex-wrap gap-2">
+          <button data-category="ALL" class="cat-btn spring-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-vibrant text-white shadow-sm">All Designs</button>
+          <button data-category="Main Gates" class="cat-btn spring-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-mudSoft text-charcoal border border-mud/20 hover:border-vibrant">Main Gates</button>
+          <button data-category="Window & Safety Grills" class="cat-btn spring-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-mudSoft text-charcoal border border-mud/20 hover:border-vibrant">Window &amp; Safety Grills</button>
+          <button data-category="Balcony & Stair Railings" class="cat-btn spring-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-mudSoft text-charcoal border border-mud/20 hover:border-vibrant">Balcony &amp; Stair Railings</button>
+          <button data-category="Rolling Shutters" class="cat-btn spring-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-mudSoft text-charcoal border border-mud/20 hover:border-vibrant">Rolling Shutters</button>
+        </div>
+
+        <!-- Search & Style Filter -->
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <input id="searchInput" type="search" placeholder="Search code (SEW-MG001), lotus, CNC..." class="px-4 py-2 rounded-xl bg-cream border border-mud/25 focus:border-vibrant focus:outline-none text-sm text-charcoal placeholder:text-mud/60 w-full sm:w-64" />
+          <select id="styleFilter" class="px-3.5 py-2 rounded-xl bg-cream border border-mud/25 focus:border-vibrant focus:outline-none text-sm text-charcoal font-semibold">
+            <option value="ALL">All Styles</option>
+            <option value="Modern">Modern</option>
+            <option value="Traditional">Traditional</option>
+            <option value="CNC Laser-Cut">CNC Laser-Cut</option>
+            <option value="Minimalist">Minimalist</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between gap-2 mt-3 pt-2.5 border-t border-mud/15 text-xs text-mud font-medium">
+        <div>Showing <strong id="showingCount" class="text-charcoal">0</strong> of <strong id="totalFilteredCount" class="text-charcoal">490</strong> designs (Explore-only catalog)</div>
+        <button id="resetFiltersBtn" class="text-vibrantDeep font-bold hover:underline">Reset Filters</button>
+      </div>
+    </div>
+
+    
+
+    <!-- Catalog Grid -->
+    <div id="catalogGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+
+    <!-- Load More Controls -->
+    <div class="mt-10 flex flex-wrap items-center justify-center gap-3">
+      <button id="loadMoreBtn" class="spring-btn px-7 py-3 rounded-2xl bg-vibrant hover:bg-vibrantDeep text-white font-bold text-sm sm:text-base shadow-md">
+        Load 24 More Designs
+      </button>
+      <button id="loadAllBtn" class="spring-btn px-6 py-3 rounded-2xl bg-sageSoft hover:bg-sage/40 border border-sage text-sageDeep font-bold text-sm">
+        Show All Matching
+      </button>
+    </div>
+  </section>
+
+  <!-- Traditional Divider -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+    <div class="indian-border rounded-full"></div>
+  </div>
+
+  <!-- About / Workshop Highlights -->
+  <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 reveal">
+    <div class="rounded-3xl bg-sageSoft/75 border border-sage/50 p-6 sm:p-10">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="space-y-2">
+          <div class="text-vibrantDeep font-extrabold text-xs uppercase tracking-wider">Custom Fabrication</div>
+          <h3 class="font-display text-xl font-bold text-charcoal">Built to Your Exact Size</h3>
+          <p class="text-sm text-charcoal/80 leading-relaxed">Every main gate, window grill, balcony railing, and rolling shutter is measured on-site and custom-welded for strength and clean finishing.</p>
+        </div>
+        <div class="space-y-2">
+          <div class="text-vibrantDeep font-extrabold text-xs uppercase tracking-wider">Design Flexibility</div>
+          <h3 class="font-display text-xl font-bold text-charcoal">Traditional to Modern</h3>
+          <p class="text-sm text-charcoal/80 leading-relaxed">Combine classic Indian geometric motifs, CNC laser-cut panels, or sleek minimalist bars tailored to your home elevation.</p>
+        </div>
+        <div class="space-y-2">
+          <div class="text-vibrantDeep font-extrabold text-xs uppercase tracking-wider">Direct Inquiry</div>
+          <h3 class="font-display text-xl font-bold text-charcoal">Quick WhatsApp Response</h3>
+          <p class="text-sm text-charcoal/80 leading-relaxed">Save your favorite design codes in the shortlist drawer and send them straight to Arjun Kumar on WhatsApp for consultation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 reveal">
+    <div class="text-center max-w-2xl mx-auto mb-8">
+      <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-charcoal">Visit or Contact Our Workshop</h2>
+      <p class="text-sm sm:text-base text-mud mt-2">Have a design code in mind? Reach out directly for site visits and custom fabrication discussions.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="rounded-2xl bg-white border border-mud/20 p-6 shadow-sm space-y-2">
+        <div class="text-xs font-extrabold uppercase tracking-wider text-sageDeep">Workshop Address</div>
+        <h3 class="text-lg font-bold text-charcoal">Maner Shrai Mohalla</h3>
+        <p class="text-sm text-charcoal/75">Maner, Patna, Bihar</p>
+      </div>
+      <div class="rounded-2xl bg-white border border-mud/20 p-6 shadow-sm space-y-2">
+        <div class="text-xs font-extrabold uppercase tracking-wider text-sageDeep">Proprietor &amp; Phone</div>
+        <h3 class="text-lg font-bold text-charcoal">Arjun Kumar</h3>
+        <p class="text-sm text-charcoal/80">Phone / WhatsApp: <a href="tel:+919334634952" class="text-vibrantDeep font-bold hover:underline">+91 9334634952</a></p>
+        <p class="text-xs text-mud break-all"><a href="mailto:arjunkumar9334634952@gmail.com" class="hover:underline">arjunkumar9334634952@gmail.com</a></p>
+      </div>
+      <div class="rounded-2xl bg-mudSoft border border-mud/25 p-6 shadow-sm space-y-3 flex flex-col justify-between">
+        <div>
+          <div class="text-xs font-extrabold uppercase tracking-wider text-mud">Direct Chat</div>
+          <p class="text-sm text-charcoal/80 mt-1">Share your shortlisted design codes or custom photo ideas directly on WhatsApp.</p>
+        </div>
+        <a href="https://wa.me/919334634952?text=Namaste%20Arjun%20ji%2C%20I%20would%20like%20to%20discuss%20a%20custom%20iron%20%26%20steel%20design%20with%20Sharma%20Engineering%20Works." target="_blank" rel="noopener noreferrer" class="spring-btn inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-vibrant hover:bg-vibrantDeep text-white font-bold text-sm shadow-sm">
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-mud/20">
+    <div class="indian-border"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-mud">
+      <div class="font-bold text-charcoal">Sharma Engineering Works — Production of Iron and Steel Products</div>
+      <div>© <span id="year"></span> Arjun Kumar • Maner, Patna, Bihar</div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919334634952?text=Namaste%20Arjun%20ji%2C%20I%20am%20exploring%20designs%20on%20Sharma%20Engineering%20Works%20website." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="spring-btn fixed bottom-5 right-5 z-40 px-4 py-3 rounded-full bg-vibrant hover:bg-vibrantDeep text-white font-bold text-sm shadow-xl shadow-orange-600/30 flex items-center gap-2">
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.14.27.1 1.69.8 1.98.94.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <!-- View Details Lightbox Modal -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-charcoal/60 backdrop-blur-sm p-4">
+    <div class="relative w-full max-w-2xl rounded-3xl bg-white border-2 border-mud/30 p-5 sm:p-6 shadow-2xl space-y-4">
+      <button id="closeLightboxBtn" aria-label="Close modal" class="spring-btn absolute top-4 right-4 w-9 h-9 rounded-full bg-mudSoft border border-mud/25 text-charcoal font-extrabold hover:bg-vibrant hover:text-white">✕</button>
+      <div id="lightboxPreview" class="rounded-2xl overflow-hidden border border-mud/20 bg-cream"></div>
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+        <div>
+          <div id="lightboxCode" class="text-xs font-extrabold text-vibrantDeep uppercase tracking-wider"></div>
+          <h3 id="lightboxTitle" class="text-2xl font-display font-extrabold text-charcoal mt-0.5"></h3>
+          <p id="lightboxMeta" class="text-sm text-mud mt-1"></p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="lightboxSaveBtn" class="spring-btn px-4 py-2.5 rounded-xl bg-sageSoft border border-sage text-sageDeep font-bold text-sm">
+            Save
+          </button>
+          <a id="lightboxWhatsApp" href="#" target="_blank" rel="noopener noreferrer" class="spring-btn px-5 py-2.5 rounded-xl bg-vibrant hover:bg-vibrantDeep text-white font-bold text-sm shadow-md">
+            Inquire on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-out Shortlist Drawer -->
+  <div id="shortlistDrawer" class="fixed inset-y-0 right-0 z-50 w-full max-w-md translate-x-full transition-transform duration-300 bg-white border-l-2 border-mud/25 shadow-2xl flex flex-col">
+    <div class="p-5 border-b border-mud/15 bg-sageSoft/60 flex items-center justify-between">
+      <div>
+        <h3 class="font-display text-lg font-extrabold text-charcoal">Your Shortlist</h3>
+        <p class="text-xs text-mud">Selected design codes for WhatsApp inquiry</p>
+      </div>
+      <button id="closeShortlistBtn" aria-label="Close shortlist" class="spring-btn w-9 h-9 rounded-xl bg-white border border-mud/20 text-charcoal font-bold">✕</button>
+    </div>
+    <div id="shortlistItems" class="flex-1 overflow-y-auto p-5 space-y-3 bg-cream"></div>
+    <div class="p-5 border-t border-mud/15 space-y-2.5 bg-white">
+      <a id="sendShortlistWhatsApp" href="#" target="_blank" rel="noopener noreferrer" class="spring-btn w-full inline-flex items-center justify-center px-5 py-3.5 rounded-xl bg-vibrant hover:bg-vibrantDeep text-white font-bold text-sm shadow-md">
+        Send Shortlist on WhatsApp
+      </a>
+      <button id="clearShortlistBtn" class="w-full py-2 text-xs font-bold text-mud hover:text-vibrantDeep">Clear Shortlist</button>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * Sharma Engineering Works — Explore-Only Catalog (Zero Pricing)
+     * 480 distinctive architectural SVG designs across 4 categories.
+     */
+    (function initApp() {
+      const CATEGORIES = [
+        { name: 'Main Gates', prefix: 'MG', count: 140, type: 'gate' },
+        { name: 'Window & Safety Grills', prefix: 'WG', count: 130, type: 'grill' },
+        { name: 'Balcony & Stair Railings', prefix: 'BR', count: 120, type: 'railing' },
+        { name: 'Rolling Shutters', prefix: 'RS', count: 90, type: 'shutter' },
+      ];
+
+      const STYLES = ['Modern', 'Traditional', 'CNC Laser-Cut', 'Minimalist'];
+      const MOTIFS = [
+        'Lotus Lattice', 'Heritage Scroll', 'Geometric Bar', 'Mandala Arch',
+        'Vertical Slats', 'Diamond Mesh', 'Floral Jaali', 'Royal Louver',
+        'Sunburst Frame', 'Stepped Pillar'
+      ];
+
+      const catalog = [];
+
+      // 10 Real Uploaded Featured Photographs (displayed first in gallery)
+      const FEATURED_PHOTOS = [
+        { code: 'SEW-G101', title: 'Automated Sliding Main Gate with Greek Key & Wood Panel', category: 'Main Gates', type: 'gate', style: 'Modern', motif: 'Greek Key & Wood Panel', badge: 'Featured Photo', img: 'images/-3-mp4.webp', variant: 0 },
+        { code: 'SEW-G102', title: 'Double-Leaf Matte Grey & Teak Wood Slat Gate with Balcony Match', category: 'Main Gates', type: 'gate', style: 'Modern', motif: 'Teak Wood Slat', badge: 'Featured Photo', img: 'images/e02b9fc307dbfeae8444a1a62b52ffb7.jpg', variant: 1 },
+        { code: 'SEW-G103', title: 'Modern Minimalist Steel Sliding Gate with Twin Rectangular Frames', category: 'Main Gates', type: 'gate', style: 'Minimalist', motif: 'Twin Rectangular Frame', badge: 'Featured Photo', img: 'images/hqdefault.jpg', variant: 2 },
+        { code: 'SEW-G104', title: 'Heavy-Duty Louvered Iron Main Gate with Side Wicket Door', category: 'Main Gates', type: 'gate', style: 'Modern', motif: 'Louvered Wicket', badge: 'Featured Photo', img: 'images/images (1).jpg', variant: 3 },
+        { code: 'SEW-G105', title: 'Classic Arched Wrought Iron Gate with Greek Key Border (Workshop Build)', category: 'Main Gates', type: 'gate', style: 'Traditional', motif: 'Arched Wrought Iron', badge: 'Workshop Raw', img: 'images/images (2).jpg', variant: 4 },
+        { code: 'SEW-G106', title: 'Luxury Black & Gold Mandala CNC Laser-Cut Main Gate', category: 'Main Gates', type: 'gate', style: 'CNC Laser-Cut', motif: 'Mandala CNC', badge: 'Featured Photo', img: 'images/images (3).jpg', variant: 0 },
+        { code: 'SEW-S101', title: 'Honeycomb Mesh Half-Grill Commercial Rolling Shutter', category: 'Rolling Shutters', type: 'shutter', style: 'Modern', motif: 'Honeycomb Mesh', badge: 'Featured Photo', img: 'images/images (4).jpg', variant: 1 },
+        { code: 'SEW-G107', title: 'Arched Wrought Iron Sliding Gate with Gold Fleur-de-Lis Accents', category: 'Main Gates', type: 'gate', style: 'Traditional', motif: 'Fleur-de-Lis', badge: 'Featured Photo', img: 'images/images (5).jpg', variant: 2 },
+        { code: 'SEW-GR101', title: 'Horizontal Bar Sliding Door Security Grill with Wheat Motif', category: 'Window & Safety Grills', type: 'grill', style: 'Traditional', motif: 'Wheat Motif', badge: 'Featured Photo', img: 'images/images (6).jpg', variant: 3 },
+        { code: 'SEW-R101', title: 'Matte Black Vertical Porch & Balcony Railing with Diamond Top', category: 'Balcony & Stair Railings', type: 'railing', style: 'Minimalist', motif: 'Diamond Top', badge: 'Featured Photo', img: 'images/images (7).jpg', variant: 4 },
+        { code: 'SEW-MG002', title: 'Floral Jaali Gate', category: 'Main Gates' , style: 'Minimalist', motif: '12345', badge: 'Featured Photo', img: 'images/download.jpg', varient: 1 },
+      ];
+      catalog.push(...FEATURED_PHOTOS);
+
+      CATEGORIES.forEach((cat) => {
+        for (let i = 1; i <= cat.count; i++) {
+          const style = STYLES[(i + cat.prefix.charCodeAt(0)) % STYLES.length];
+          const motif = MOTIFS[(i * 3 + cat.name.length) % MOTIFS.length];
+          const code = `SEW-${cat.prefix}${String(i).padStart(3, '0')}`;
+          catalog.push({
+            code,
+            category: cat.name,
+            type: cat.type,
+            style,
+            motif,
+            title: `${motif} ${cat.type === 'gate' ? 'Gate' : cat.type === 'grill' ? 'Grill' : cat.type === 'railing' ? 'Railing' : 'Shutter'}`,
+            variant: i % 5,
+          });
+        }
+      });
+
+      // State
+      let activeCategory = 'ALL';
+      let activeStyle = 'ALL';
+      let searchQuery = '';
+      let visibleLimit = 24;
+      let shortlist = [];
+      try {
+        shortlist = JSON.parse(localStorage.getItem('sew_light_shortlist') || '[]');
+      } catch (e) {
+        shortlist = [];
+      }
+
+      // DOM elements
+      const gridEl = document.getElementById('catalogGrid');
+      const showingCountEl = document.getElementById('showingCount');
+      const totalFilteredCountEl = document.getElementById('totalFilteredCount');
+      const loadMoreBtn = document.getElementById('loadMoreBtn');
+      const loadAllBtn = document.getElementById('loadAllBtn');
+      const searchInput = document.getElementById('searchInput');
+      const styleFilter = document.getElementById('styleFilter');
+      const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+      const drawer = document.getElementById('shortlistDrawer');
+      const shortlistCountEl = document.getElementById('shortlistCount');
+      const shortlistItemsEl = document.getElementById('shortlistItems');
+      const sendShortlistWhatsApp = document.getElementById('sendShortlistWhatsApp');
+      const lightboxModal = document.getElementById('lightboxModal');
+      const lightboxSaveBtn = document.getElementById('lightboxSaveBtn');
+
+      function buildWhatsAppLink(text) {
+        return `https://wa.me/919334634952?text=${encodeURIComponent(text)}`;
+      }
+
+      // Architectural SVG illustration tailored to each category in the light earthy palette
+      function renderDesignArtwork(item, isLarge = false) {
+        const heightClass = isLarge ? 'h-64 sm:h-72' : 'h-48';
+        const frameColor = item.style === 'Traditional' ? '#8B5E3C' : item.style === 'CNC Laser-Cut' ? '#4E6B4A' : item.style === 'Modern' ? '#2D241E' : '#A67B5B';
+        const accentColor = item.variant % 2 === 0 ? '#F97316' : '#8FA88B';
+        let innerSVG = '';
+
+        if (item.type === 'gate') {
+          innerSVG = `
+            <!-- Pillar walls -->
+            <rect x="8" y="14" width="22" height="122" rx="3" fill="#E8F0E6" stroke="#8B5E3C" stroke-width="1.5"/>
+            <rect x="210" y="14" width="22" height="122" rx="3" fill="#E8F0E6" stroke="#8B5E3C" stroke-width="1.5"/>
+            <!-- Double Leaf Main Gate -->
+            <rect x="34" y="22" width="84" height="112" rx="3" fill="#FFFFFF" stroke="${frameColor}" stroke-width="3.2"/>
+            <rect x="122" y="22" width="84" height="112" rx="3" fill="#FFFFFF" stroke="${frameColor}" stroke-width="3.2"/>
+            <!-- Center Architectural Motif -->
+            <circle cx="120" cy="78" r="24" fill="${accentColor}" fill-opacity="0.18" stroke="#F97316" stroke-width="2"/>
+            <polygon points="120,44 134,78 120,112 106,78" fill="#8FA88B" fill-opacity="0.35" stroke="${frameColor}" stroke-width="1.5"/>
+            <!-- Vertical Gate Bars -->
+            <line x1="54" y1="22" x2="54" y2="134" stroke="${frameColor}" stroke-width="2"/>
+            <line x1="74" y1="22" x2="74" y2="134" stroke="${frameColor}" stroke-width="2"/>
+            <line x1="94" y1="22" x2="94" y2="134" stroke="${frameColor}" stroke-width="2"/>
+            <line x1="146" y1="22" x2="146" y2="134" stroke="${frameColor}" stroke-width="2"/>
+            <line x1="166" y1="22" x2="166" y2="134" stroke="${frameColor}" stroke-width="2"/>
+            <line x1="186" y1="22" x2="186" y2="134" stroke="${frameColor}" stroke-width="2"/>
+            <!-- Handles -->
+            <line x1="112" y1="70" x2="112" y2="88" stroke="#F97316" stroke-width="3" stroke-linecap="round"/>
+            <line x1="128" y1="70" x2="128" y2="88" stroke="#F97316" stroke-width="3" stroke-linecap="round"/>
+          `;
+        } else if (item.type === 'grill') {
+          innerSVG = `
+            <!-- Window Frame -->
+            <rect x="34" y="18" width="172" height="114" rx="6" fill="#FFFFFF" stroke="#8B5E3C" stroke-width="3.5"/>
+            <rect x="44" y="28" width="152" height="94" rx="3" fill="#E8F0E6" fill-opacity="0.45" stroke="${frameColor}" stroke-width="2"/>
+            <!-- Geometric Grill Pattern -->
+            <line x1="44" y1="60" x2="196" y2="60" stroke="${frameColor}" stroke-width="2"/>
+            <line x1="44" y1="90" x2="196" y2="90" stroke="${frameColor}" stroke-width="2"/>
+            <line x1="82" y1="28" x2="82" y2="122" stroke="${frameColor}" stroke-width="2"/>
+            <line x1="120" y1="28" x2="120" y2="122" stroke="${frameColor}" stroke-width="2"/>
+            <line x1="158" y1="28" x2="158" y2="122" stroke="${frameColor}" stroke-width="2"/>
+            <polygon points="120,38 148,75 120,112 92,75" fill="${accentColor}" fill-opacity="0.22" stroke="#F97316" stroke-width="2.2"/>
+            <circle cx="120" cy="75" r="10" fill="#FFFFFF" stroke="#8B5E3C" stroke-width="2"/>
+          `;
+        } else if (item.type === 'railing') {
+          innerSVG = `
+            <!-- Base Floor Slab -->
+            <rect x="14" y="114" width="212" height="18" rx="3" fill="#F2E8DF" stroke="#8B5E3C" stroke-width="1.5"/>
+            <!-- Glass / Accent Panel -->
+            <rect x="28" y="42" width="184" height="68" fill="#E8F0E6" fill-opacity="0.55" stroke="#8FA88B" stroke-width="1.5"/>
+            <!-- Top Handrail -->
+            <line x1="18" y1="36" x2="222" y2="36" stroke="${frameColor}" stroke-width="5" stroke-linecap="round"/>
+            <line x1="18" y1="108" x2="222" y2="108" stroke="${frameColor}" stroke-width="3"/>
+            <!-- Balusters -->
+            <line x1="42" y1="36" x2="42" y2="114" stroke="${frameColor}" stroke-width="3"/>
+            <line x1="81" y1="36" x2="81" y2="114" stroke="${frameColor}" stroke-width="3"/>
+            <line x1="120" y1="36" x2="120" y2="114" stroke="${frameColor}" stroke-width="3"/>
+            <line x1="159" y1="36" x2="159" y2="114" stroke="${frameColor}" stroke-width="3"/>
+            <line x1="198" y1="36" x2="198" y2="114" stroke="${frameColor}" stroke-width="3"/>
+            <circle cx="120" cy="72" r="14" fill="${accentColor}" fill-opacity="0.22" stroke="#F97316" stroke-width="2"/>
+          `;
+        } else {
+          innerSVG = `
+            <!-- Shutter Box & Guide Channels -->
+            <rect x="28" y="16" width="184" height="18" rx="3" fill="#8B5E3C"/>
+            <rect x="28" y="34" width="10" height="100" fill="${frameColor}"/>
+            <rect x="202" y="34" width="10" height="100" fill="${frameColor}"/>
+            <!-- Shutter Slats -->
+            <rect x="38" y="34" width="164" height="100" fill="#FFFFFF" stroke="${frameColor}" stroke-width="1.5"/>
+            <line x1="38" y1="50" x2="202" y2="50" stroke="${frameColor}" stroke-width="1.6"/>
+            <line x1="38" y1="66" x2="202" y2="66" stroke="${frameColor}" stroke-width="1.6"/>
+            <line x1="38" y1="82" x2="202" y2="82" stroke="${frameColor}" stroke-width="1.6"/>
+            <line x1="38" y1="98" x2="202" y2="98" stroke="${frameColor}" stroke-width="1.6"/>
+            <line x1="38" y1="114" x2="202" y2="114" stroke="${frameColor}" stroke-width="1.6"/>
+            <!-- Perforated Center Band -->
+            <rect x="38" y="66" width="164" height="32" fill="${accentColor}" fill-opacity="0.18"/>
+            <!-- Bottom Handle -->
+            <line x1="100" y1="126" x2="140" y2="126" stroke="#F97316" stroke-width="3.5" stroke-linecap="round"/>
+          `;
+        }
+
+        if (item.img) {
+          const mediaClass = isLarge ? 'lightbox-media relative rounded-2xl overflow-hidden bg-[#f8f6f2]' : 'card-media border-b border-mud/15';
+          const badgeBg = item.badge === 'Workshop Raw'
+            ? 'bg-mudSoft border-mud/40 text-mud'
+            : 'bg-sageSoft border-sage/60 text-sageDeep';
+          return `
+            <div class="${mediaClass}">
+              <img
+                src="${item.img}"
+                alt="${item.title} — Sharma Engineering Works"
+                loading="${isLarge ? 'eager' : 'lazy'}"
+                onerror="this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center bg-gradient-to-br from-cream via-mudSoft/60 to-sageSoft/70">
+                <svg viewBox="0 0 240 150" class="w-full h-full">${innerSVG}</svg>
+              </div>
+              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-mud/25 text-[10px] font-extrabold text-charcoal shadow-sm">${item.code}</span>
+              <span class="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full border ${badgeBg} text-[10px] font-bold shadow-sm">${item.badge || item.style}</span>
+              <div class="absolute bottom-2 right-2.5 px-2 py-0.5 rounded-md bg-white/85 backdrop-blur-sm border border-mud/20 flex items-center gap-1 pointer-events-none">
+                <span class="w-1.5 h-1.5 rounded-full bg-vibrant"></span>
+                <span class="text-[9px] font-extrabold tracking-widest text-mud/90">SEW</span>
+              </div>
+            </div>
+          `;
+        }
+
+        return `
+          <div class="relative ${heightClass} bg-gradient-to-br from-cream via-mudSoft/60 to-sageSoft/70 flex items-center justify-center overflow-hidden border-b border-mud/15">
+            <svg viewBox="0 0 240 150" class="w-full h-full">
+              ${innerSVG}
+            </svg>
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-white/95 border border-mud/25 text-[10px] font-extrabold text-charcoal shadow-sm">${item.code}</span>
+            <span class="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full bg-sageSoft border border-sage/50 text-[10px] font-bold text-sageDeep">${item.style}</span>
+            <!-- Sleek Corner SEW Logo Watermark -->
+            <div class="absolute bottom-2 right-2.5 px-2 py-0.5 rounded-md bg-white/80 backdrop-blur-sm border border-mud/20 flex items-center gap-1 pointer-events-none">
+              <span class="w-1.5 h-1.5 rounded-full bg-vibrant"></span>
+              <span class="text-[9px] font-extrabold tracking-widest text-mud/90">SEW</span>
+            </div>
+          </div>
+        `;
+      }
+
+      function getFiltered() {
+        const q = searchQuery.trim().toLowerCase();
+        return catalog.filter((item) => {
+          const catOk = activeCategory === 'ALL' || item.category === activeCategory;
+          const styleOk = activeStyle === 'ALL' || item.style === activeStyle;
+          const qOk = !q ||
+            item.code.toLowerCase().includes(q) ||
+            item.title.toLowerCase().includes(q) ||
+            item.category.toLowerCase().includes(q) ||
+            item.style.toLowerCase().includes(q) ||
+            item.motif.toLowerCase().includes(q);
+          return catOk && styleOk && qOk;
+        });
+      }
+
+      function renderCatalog() {
+        const filtered = getFiltered();
+        const slice = filtered.slice(0, visibleLimit);
+        totalFilteredCountEl.textContent = filtered.length.toLocaleString('en-IN');
+        showingCountEl.textContent = slice.length.toLocaleString('en-IN');
+
+        if (slice.length === 0) {
+          gridEl.innerHTML = `
+            <div class="col-span-full text-center py-14 rounded-2xl bg-white border border-mud/20">
+              <p class="font-display text-xl font-bold text-charcoal">No matching designs found</p>
+              <p class="text-sm text-mud mt-1">Try clearing your search or selecting another category.</p>
+            </div>
+          `;
+        } else {
+          gridEl.innerHTML = slice.map((item) => {
+            const isSaved = shortlist.includes(item.code);
+            return `
+              <article class="card design-card rounded-2xl bg-white border border-mud/20 overflow-hidden flex flex-col">
+                <div class="cursor-pointer" onclick="window.__openLightbox('${item.code}')">
+                  ${renderDesignArtwork(item)}
+                </div>
+                <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+                  <div>
+                    <h3 class="font-bold text-charcoal text-sm sm:text-base leading-snug">${item.title}</h3>
+                    <p class="text-xs font-medium text-mud mt-1">${item.category} • ${item.style}</p>
+                  </div>
+                  <div class="flex items-center gap-2 pt-1">
+                    <button onclick="window.__openLightbox('${item.code}')" class="spring-btn flex-1 py-2 rounded-xl bg-mudSoft hover:bg-mud/20 text-charcoal font-bold text-xs border border-mud/20">
+                      View Details
+                    </button>
+                    <button onclick="window.__toggleShortlist('${item.code}')" class="spring-btn px-3.5 py-2 rounded-xl text-xs font-bold border ${isSaved ? 'bg-vibrant text-white border-vibrant' : 'bg-sageSoft text-sageDeep border-sage hover:border-vibrant'}">
+                      ${isSaved ? 'Saved' : 'Save'}
+                    </button>
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join('');
+        }
+
+        loadMoreBtn.classList.toggle('hidden', slice.length >= filtered.length);
+        loadAllBtn.classList.toggle('hidden', slice.length >= filtered.length);
+      }
+
+      function updateShortlistUI() {
+        shortlistCountEl.textContent = shortlist.length;
+        try { localStorage.setItem('sew_light_shortlist', JSON.stringify(shortlist)); } catch (e) {}
+
+        if (shortlist.length === 0) {
+          shortlistItemsEl.innerHTML = `<p class="text-sm text-mud text-center py-10">No designs shortlisted yet. Tap <strong>Save</strong> on any design to add it here.</p>`;
+          sendShortlistWhatsApp.href = buildWhatsAppLink('Namaste Arjun ji, I visited Sharma Engineering Works website and would like to inquire about designs.');
+          return;
+        }
+
+        const lines = [];
+        shortlistItemsEl.innerHTML = shortlist.map((code) => {
+          const item = catalog.find((c) => c.code === code);
+          if (!item) return '';
+          lines.push(`${item.code} (${item.title})`);
+          return `
+            <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white border border-mud/20 shadow-sm">
+              <div>
+                <div class="text-xs font-extrabold text-vibrantDeep">${item.code}</div>
+                <div class="text-sm font-bold text-charcoal">${item.title}</div>
+                <div class="text-[11px] text-mud">${item.category} • ${item.style}</div>
+              </div>
+              <button onclick="window.__toggleShortlist('${item.code}')" class="text-xs font-bold text-vibrantDeep hover:underline px-2 py-1">Remove</button>
+            </div>
+          `;
+        }).join('');
+
+        sendShortlistWhatsApp.href = buildWhatsAppLink(
+          `Namaste Arjun ji, I shortlisted these designs from Sharma Engineering Works:\n${lines.join('\n')}\nPlease share details.`
+        );
+      }
+
+      function syncCategoryButtons() {
+        document.querySelectorAll('.cat-btn').forEach((b) => {
+          if (b.dataset.category === activeCategory) {
+            b.className = 'cat-btn spring-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-vibrant text-white shadow-sm';
+          } else {
+            b.className = 'cat-btn spring-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-mudSoft text-charcoal border border-mud/20 hover:border-vibrant';
+          }
+        });
+      }
+
+      window.__selectCategory = function(catName) {
+        activeCategory = catName;
+        visibleLimit = 24;
+        syncCategoryButtons();
+        renderCatalog();
+        document.getElementById('catalog').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+
+      window.__toggleShortlist = function(code) {
+        if (shortlist.includes(code)) {
+          shortlist = shortlist.filter((c) => c !== code);
+        } else {
+          shortlist.push(code);
+        }
+        updateShortlistUI();
+        renderCatalog();
+      };
+
+      let currentLightboxCode = null;
+      window.__openLightbox = function(code) {
+        const item = catalog.find((c) => c.code === code);
+        if (!item) return;
+        currentLightboxCode = code;
+        const isSaved = shortlist.includes(code);
+        document.getElementById('lightboxPreview').innerHTML = renderDesignArtwork(item, true);
+        document.getElementById('lightboxCode').textContent = `${item.code} • ${item.category}`;
+        document.getElementById('lightboxTitle').textContent = item.title;
+        document.getElementById('lightboxMeta').textContent = `Style: ${item.style} • Custom built to exact site measurement`;
+        document.getElementById('lightboxWhatsApp').href = buildWhatsAppLink(
+          `Namaste Arjun ji, I want to inquire about Sharma Engineering Works design ${item.code} (${item.title} - ${item.category}, ${item.style}).`
+        );
+        lightboxSaveBtn.textContent = isSaved ? 'Saved' : 'Save';
+        lightboxSaveBtn.className = isSaved
+          ? 'spring-btn px-4 py-2.5 rounded-xl bg-vibrant text-white font-bold text-sm'
+          : 'spring-btn px-4 py-2.5 rounded-xl bg-sageSoft border border-sage text-sageDeep font-bold text-sm';
+        lightboxModal.classList.remove('hidden');
+        lightboxModal.classList.add('flex');
+      };
+
+      lightboxSaveBtn.addEventListener('click', () => {
+        if (!currentLightboxCode) return;
+        window.__toggleShortlist(currentLightboxCode);
+        const isSaved = shortlist.includes(currentLightboxCode);
+        lightboxSaveBtn.textContent = isSaved ? 'Saved' : 'Save';
+        lightboxSaveBtn.className = isSaved
+          ? 'spring-btn px-4 py-2.5 rounded-xl bg-vibrant text-white font-bold text-sm'
+          : 'spring-btn px-4 py-2.5 rounded-xl bg-sageSoft border border-sage text-sageDeep font-bold text-sm';
+      });
+
+      document.getElementById('closeLightboxBtn').addEventListener('click', () => {
+        lightboxModal.classList.add('hidden');
+        lightboxModal.classList.remove('flex');
+      });
+
+      document.getElementById('openShortlistBtn').addEventListener('click', () => drawer.classList.remove('translate-x-full'));
+      document.getElementById('closeShortlistBtn').addEventListener('click', () => drawer.classList.add('translate-x-full'));
+      document.getElementById('clearShortlistBtn').addEventListener('click', () => {
+        shortlist = [];
+        updateShortlistUI();
+        renderCatalog();
+      });
+
+      document.querySelectorAll('.cat-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.category;
+          visibleLimit = 24;
+          syncCategoryButtons();
+          renderCatalog();
+        });
+      });
+
+      searchInput.addEventListener('input', (e) => { searchQuery = e.target.value; visibleLimit = 24; renderCatalog(); });
+      styleFilter.addEventListener('change', (e) => { activeStyle = e.target.value; visibleLimit = 24; renderCatalog(); });
+      resetFiltersBtn.addEventListener('click', () => {
+        activeCategory = 'ALL';
+        activeStyle = 'ALL';
+        searchQuery = '';
+        searchInput.value = '';
+        styleFilter.value = 'ALL';
+        visibleLimit = 24;
+        syncCategoryButtons();
+        renderCatalog();
+      });
+
+      loadMoreBtn.addEventListener('click', () => { visibleLimit += 24; renderCatalog(); });
+      loadAllBtn.addEventListener('click', () => { visibleLimit = catalog.length; renderCatalog(); });
+
+      // Scroll reveal
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.classList.add('visible');
+        });
+      }, { threshold: 0.1 });
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Init
+      updateShortlistUI();
+      renderCatalog();
+    })();
+  </script>
+</body>
+</html>
